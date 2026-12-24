@@ -1,0 +1,290 @@
+{
+  "title": "Undergraduate, Master's, PhD, Postdoc: How Do They Fit Together?",
+  "series": "Research Essentials",
+  "episode": 1,
+  "language": "en",
+  "mainCount": 15,
+  "presenter": {
+    "institution": "Research Essentials",
+    "name": "Anonymous"
+  },
+  "slides": [
+    {
+      "title": "Undergraduate, Master's, PhD, Postdoc: How Do They Fit Together?",
+      "chapter": "Introduction",
+      "html": "<div class=\"cover-layout\"><div class=\"cover-copy\"><h1>Undergraduate, Master's, PhD, Postdoc:<br><em>How Do They Fit Together?</em></h1><p class=\"cover-sub\">Understanding academic training, research groups and faculty careers</p><div class=\"cover-baseline\"><span>Research Essentials</span><span>Episode 1</span></div></div><div class=\"cover-map\" aria-label=\"Three parts of this episode\"><div class=\"cover-band\"><span>Education</span><strong>Undergraduate → Master's → Doctoral</strong></div><div class=\"cover-band accent\"><span>Research and careers</span><strong>Postdoctoral research</strong></div><div class=\"cover-band\"><span>Roles and appointments</span><strong>Adviser / PI / Professor<br>Tenure-track</strong></div></div></div>",
+      "steps": 0,
+      "cls": "cover"
+    },
+    {
+      "title": "Student Status, Education and Degrees",
+      "chapter": "Education and Degrees",
+      "html": "<table class=\"degree-table\"><thead><tr><th>Student status</th><th>Education completed in China</th><th>Degree, if requirements are met</th></tr></thead><tbody><tr><td>Undergraduate student</td><td>Undergraduate education</td><td><strong>Bachelor's degree</strong></td></tr><tr data-step=\"1\"><td>Master's student</td><td>Master's-level graduate education</td><td><strong>Master's degree</strong></td></tr><tr data-step=\"2\"><td>Doctoral student</td><td>Doctoral-level graduate education</td><td><strong>Doctoral degree</strong></td></tr></tbody></table>",
+      "steps": 2,
+      "cls": ""
+    },
+    {
+      "title": "Training Goals at a Glance",
+      "chapter": "Education and Degrees",
+      "html": "\n<table class=\"training-matrix\"><thead><tr><th>Stage</th><th>Training focus</th><th>Example: program performance</th></tr></thead><tbody><tr><td>Undergraduate</td><td>Build foundations and apply established methods</td><td>Understand a bottleneck and implement an optimization</td></tr><tr data-step=\"1\"><td>Master's</td><td>Develop depth in a field and evaluate possible approaches</td><td>Compare methods in a specific setting and explain the results</td></tr><tr data-step=\"2\"><td>Doctoral</td><td>Frame research questions and establish original contributions</td><td>Identify a limitation, then propose and test a new approach</td></tr></tbody></table>\n",
+      "steps": 2,
+      "cls": ""
+    },
+    {
+      "title": "A Doctorate and a Postdoc",
+      "chapter": "Postdocs and Careers",
+      "html": "\n<div class=\"degree-comparison\"><div><h3>PhD</h3><p class=\"comparison-term\">Doctor of Philosophy</p><p>A research doctorate awarded across disciplines</p><small>Philosophy here refers broadly to the pursuit of knowledge.</small></div><div data-step=\"1\"><h3>Postdoc</h3><p class=\"comparison-term\">Postdoctoral Researcher</p><p>A temporary research appointment with professional development</p></div></div><div class=\"takeaway\">A doctorate is a degree; a postdoc is research experience.</div>\n",
+      "steps": 1,
+      "cls": ""
+    },
+    {
+      "title": "Why Do a Postdoc?",
+      "chapter": "Postdocs and Careers",
+      "html": "<div class=\"reason-rows\"><div><strong>Explore</strong><h3>New directions and methods</h3><p>Develop skills and experience in a different research environment</p></div><div data-step=\"1\"><strong>Build</strong><h3>Research and collaborations</h3><p>Advance work and build a wider network of collaborators</p></div><div data-step=\"2\"><strong>Develop</strong><h3>Greater research independence</h3><p>Shape a research agenda and prepare for the next career stage</p></div></div>",
+      "steps": 2,
+      "cls": ""
+    },
+    {
+      "title": "How a Research Group Works",
+      "chapter": "Research Groups and Roles",
+      "html": "<div class=\"lab-map\"><div class=\"lab-top\"><strong>Project / group lead</strong><span>Direction, projects, resources and guidance</span></div><div class=\"lab-collaboration\"><div><strong>Postdocs and research staff</strong><span>Research / Methods / Collaborative guidance</span></div><div><strong>Doctoral and master's students</strong><span>Research training / Projects / Degree work</span></div><div><strong>Undergraduate researchers</strong><span>Learning methods / Contributing / Exploring</span></div></div><div class=\"lab-result\">Working together on research questions, experiments and outcomes</div></div>",
+      "steps": 0,
+      "cls": ""
+    },
+    {
+      "title": "Adviser, PI and Professor: Different Roles",
+      "chapter": "Research Groups and Roles",
+      "html": "<p class=\"role-definition\">PI = Principal Investigator: responsibility for a research project</p><div class=\"role-compare pi-roles\"><div><strong>Adviser</strong><p>Whose education and research do you supervise?</p><small>A supervision relationship</small></div><div data-step=\"1\"><strong>PI</strong><p>Which research project are you responsible for?</p><small>Responsibility for a project</small></div><div data-step=\"2\"><strong>Professor</strong><p>What faculty rank or position do you hold?</p><small>A faculty rank</small></div></div>\n<section class=\"independent-pi\" data-step=\"3\"><h3>Independent PI System</h3><p>Lead a research group with autonomy over its direction, team and resources.</p><p class=\"pi-example\">An assistant professor can lead an independent research group.</p></section>\n",
+      "steps": 3,
+      "cls": ""
+    },
+    {
+      "title": "RA, RAP and Research Appointments",
+      "chapter": "Academic Roles",
+      "html": "<table class=\"roles-table\"><thead><tr><th>Title</th><th>What it tells you</th></tr></thead><tbody><tr><td><strong>RA — Research Assistant</strong></td><td>Contribute to research through code, data, experiments and analysis</td></tr><tr data-step=\"1\"><td><strong>TA — Teaching Assistant</strong></td><td>Support courses, tutorials, laboratory sessions and feedback</td></tr><tr data-step=\"2\"><td><strong>RAP — Research Assistant Professor</strong></td><td>A research-focused academic appointment</td></tr><tr data-step=\"3\"><td><strong>Research Scientist</strong></td><td>A staff appointment focused on scientific research</td></tr></tbody></table><div class=\"research-title-line\"><span>Research professorial titles</span><strong>Research Assistant Professor → Research Associate Professor → Research Professor</strong></div>",
+      "steps": 3,
+      "cls": ""
+    },
+    {
+      "title": "Assistant, Associate and Full Professor",
+      "chapter": "Rank and Appointment",
+      "html": "<div class=\"rank-row\"><div><strong>Assistant<br>Professor</strong></div><span aria-hidden=\"true\">→</span><div><strong>Associate<br>Professor</strong></div><span aria-hidden=\"true\">→</span><div><strong>Full<br>Professor</strong></div></div>\n<div class=\"rank-focus\" data-step=\"1\"><div><strong>Research Professor</strong><span>Research focus</span></div><div><strong>Teaching Professor</strong><span>Teaching focus</span></div><div><strong>Professor of Practice</strong><span>Professional practice</span></div></div>\n<div class=\"appointment-strip\" data-step=\"2\"><span>Appointment status</span><strong>Tenure-track</strong><strong>Tenured</strong><strong>Other appointments</strong></div>",
+      "steps": 2,
+      "cls": ""
+    },
+    {
+      "title": "Professional Title Levels in China",
+      "chapter": "Titles and Appointments",
+      "html": "\n<table class=\"title-level-table\"><thead><tr><th>Title level</th><th>University teaching titles</th><th>Natural-science research titles</th></tr></thead><tbody>\n<tr><td>Junior</td><td>Assistant Lecturer</td><td>Research Intern</td></tr>\n<tr data-step=\"1\"><td>Intermediate</td><td>Lecturer</td><td>Assistant Researcher</td></tr>\n<tr data-step=\"2\"><td>Associate senior</td><td>Associate Professor</td><td>Associate Researcher</td></tr>\n<tr data-step=\"3\"><td>Full senior</td><td>Professor</td><td>Researcher</td></tr>\n</tbody></table>\n",
+      "steps": 3,
+      "cls": ""
+    },
+    {
+      "title": "Chairs, Distinctions and Leadership",
+      "chapter": "Titles and Appointments",
+      "html": "<table class=\"roles-table\"><thead><tr><th>Title</th><th>What it tells you</th></tr></thead><tbody><tr><td><strong>Chair Professor</strong></td><td>A senior academic appointment or distinction</td></tr><tr data-step=\"1\"><td><strong>Named / Endowed Professor</strong></td><td>A named professorship, often supported by an endowment</td></tr><tr data-step=\"2\"><td><strong>Distinguished / Specially Appointed Professor</strong></td><td>Recognition or appointment under a specific university or talent scheme</td></tr><tr data-step=\"3\"><td><strong>Department Chair / Dean</strong></td><td>Leadership of a department or school</td></tr></tbody></table>",
+      "steps": 3,
+      "cls": ""
+    },
+    {
+      "title": "Visiting, Adjunct, Emeritus and Honorary",
+      "chapter": "Titles and Appointments",
+      "html": "<table class=\"roles-table\"><thead><tr><th>Title</th><th>What it tells you</th></tr></thead><tbody><tr><td><strong>Visiting Professor</strong></td><td>A temporary academic appointment at a host institution</td></tr><tr data-step=\"1\"><td><strong>Adjunct Professor</strong></td><td>A part-time or additional academic affiliation</td></tr><tr data-step=\"2\"><td><strong>Professor Emeritus / Emerita</strong></td><td>Recognition associated with retirement</td></tr><tr data-step=\"3\"><td><strong>Honorary Professor</strong></td><td>An honorary academic title</td></tr></tbody></table>",
+      "steps": 3,
+      "cls": ""
+    },
+    {
+      "title": "Tenure-Track and Tenure",
+      "chapter": "Rank and Appointment",
+      "html": "<div class=\"term-heading\"><strong>tenure-track</strong><span>An appointment and review pathway</span></div><div class=\"tenure-flow\"><div><strong>Appointment</strong><small>Enter an eligible faculty position</small></div><b aria-hidden=\"true\">→</b><div><strong>Development and review</strong><small>Research / Teaching / Service</small></div><b aria-hidden=\"true\">→</b><div><strong>Tenure review</strong><small>Assessment under institutional rules</small></div></div><div class=\"tenure-outcomes\" data-step=\"1\"><span>Tenure following a successful review</span><span>Other outcomes follow institutional policy</span></div><p class=\"tenure-purpose-note\">Tenure supports academic freedom and stable conditions for long-term work.</p>",
+      "steps": 1,
+      "cls": ""
+    },
+    {
+      "title": "From the People to the Research",
+      "chapter": "Recap",
+      "html": "<div class=\"summary-map\"><div><span>Education and qualifications</span><strong>Students and degrees<br>Undergraduate to doctoral</strong></div><div><span>Research and responsibilities</span><strong>Postdocs / RA / RAP<br>Advisers and PIs</strong></div><div><span>Titles and appointments</span><strong>Ranks and title levels<br>Chairs / Tenure-track / Tenure</strong></div></div><p class=\"summary-action\">Find a faculty profile and identify each kind of information.</p><div class=\"next-episode\"><span>Next episode</span><strong>Papers, conferences, journals and rankings: how do they fit together?</strong></div>",
+      "steps": 0,
+      "cls": ""
+    },
+    {
+      "title": "Sources: Training and Careers",
+      "chapter": "Sources",
+      "html": "<div class=\"source-grid\"><a href=\"https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202404/t20240426_1127804.html\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>China MOE / Academic Degrees Law</strong><span>Degree levels and award requirements.</span></a><a href=\"https://www.moe.gov.cn/jyb_xwfb/s271/202404/t20240426_1127774.html\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>China MOE / Degree Types</strong><span>Research and professional degree routes.</span></a><a href=\"https://bsh.jlu.edu.cn/info/1036/1296.htm\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Jilin University / Postdoc FAQ</strong><span>Postdoctoral status in the Chinese context.</span></a><a href=\"https://postdocs.stanford.edu/faculty-mentors/postdoc-basics-new-faculty\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Stanford / Postdoc Training</strong><span>Research, mentoring and career development.</span></a><a href=\"https://www.era.nih.gov/erahelp/commons/Commons/roles/PI.htm?TocPath=Commons+Basics%7CUser+Roles+Summary%7C_____8\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>US NIH / Principal Investigator</strong><span>Responsibilities for leading a research project.</span></a><a href=\"https://research.fas.harvard.edu/pi-eligibility\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Harvard / PI Eligibility</strong><span>Institutional and funder eligibility rules.</span></a><a href=\"https://www.aaup.org/tenure\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>AAUP / Tenure</strong><span>US tenure, stability and academic freedom.</span></a><a href=\"https://www.aaup.org/evaluations-and-reviews\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>AAUP / Evaluations and Reviews</strong><span>Review processes and appointment outcomes.</span></a><a href=\"https://sustech.edu.cn/zh/colleges/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>SUSTech / Faculty Directory</strong><span>Faculty rank and tenure status as separate labels.</span></a><a href=\"https://globalyouth.wharton.upenn.edu/glossary/phd/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Penn / The Meaning of PhD</strong><span>The broad meaning of Philosophy in the degree name.</span></a></div>",
+      "steps": 0,
+      "cls": "sources-slide"
+    },
+    {
+      "title": "Sources: Academic Roles",
+      "chapter": "Sources",
+      "html": "<div class=\"source-grid\"><a href=\"https://phy.sustech.edu.cn/contact/recru/cid/278.html?lang=zh-cn\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>SUSTech / Research Assistant Professors</strong><span>RAP, research duties and research professorial titles.</span></a><a href=\"https://stonecenter.uchicago.edu/get-involved/work-with-us/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>UChicago / Research Assistants</strong><span>Undergraduate and graduate research assistant work.</span></a><a href=\"https://www.bjfsh.gov.cn/zsk/zcwd/202301/t20230118_40057150.shtml\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>China / Teacher Title Levels</strong><span>Assistant lecturer, lecturer, associate professor and professor.</span></a><a href=\"https://www.mohrss.gov.cn/zyjsrygls/ZYJSRYGLSzhengcewenjian/201905/t20190510_317508.html\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>China / Research Title Levels</strong><span>Research intern, assistant researcher, associate researcher and researcher.</span></a><a href=\"https://facultyhandbook.stanford.edu/index/chapter-1-university\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Stanford / Faculty and Staff Titles</strong><span>Professorial ranks, research staff and appointment types.</span></a><a href=\"https://hr.ustc.edu.cn/cn/personnel/uploadfile/P0327/638555962827765180.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>USTC / Chair Professor Appointments</strong><span>A university chair-professor appointment scheme.</span></a><a href=\"https://ed.stanford.edu/news/stanford-receives-two-new-endowed-chairs-education\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Stanford / Endowed Chairs</strong><span>Named professorships supported by endowments.</span></a><a href=\"https://ap.washington.edu/ahr/policies/uw-faculty-policy-primer/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Washington / Faculty Appointments</strong><span>Visiting, adjunct and teaching appointments.</span></a><a href=\"https://ap.washington.edu/ahr/academic-titles-ranks/emeritus-retiree-appointments/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Washington / Emeritus Status</strong><span>Recognition conferred in connection with retirement.</span></a><a href=\"https://www.moe.gov.cn/jyb_xwfb/moe_2082/zl_2020n/2020_zl66/202012/t20201218_506355.html\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>China MOE / Independent PIs</strong><span>Autonomy in research, teams, funding and student training.</span></a></div>",
+      "steps": 0,
+      "cls": "sources-slide"
+    },
+    {
+      "title": "Thanks for Watching",
+      "chapter": "Thank You",
+      "html": "<div class=\"closing-message\"><p>Your questions and feedback are welcome.</p><p>Leave a comment and tell me what you'd like to see next.</p></div>",
+      "steps": 0,
+      "cls": "closing-slide"
+    }
+  ],
+  "sources": [
+    {
+      "id": "degree",
+      "title": "China MOE / Academic Degrees Law",
+      "url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyfl/202404/t20240426_1127804.html",
+      "note": "Degree levels and award requirements."
+    },
+    {
+      "id": "degree-types",
+      "title": "China MOE / Degree Types",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/s271/202404/t20240426_1127774.html",
+      "note": "Research and professional degree routes."
+    },
+    {
+      "id": "postdoc-cn",
+      "title": "Jilin University / Postdoc FAQ",
+      "url": "https://bsh.jlu.edu.cn/info/1036/1296.htm",
+      "note": "Postdoctoral status in the Chinese context."
+    },
+    {
+      "id": "postdoc",
+      "title": "Stanford / Postdoc Training",
+      "url": "https://postdocs.stanford.edu/faculty-mentors/postdoc-basics-new-faculty",
+      "note": "Research, mentoring and career development."
+    },
+    {
+      "id": "pi",
+      "title": "US NIH / Principal Investigator",
+      "url": "https://www.era.nih.gov/erahelp/commons/Commons/roles/PI.htm?TocPath=Commons+Basics%7CUser+Roles+Summary%7C_____8",
+      "note": "Responsibilities for leading a research project."
+    },
+    {
+      "id": "pi-rights",
+      "title": "Harvard / PI Eligibility",
+      "url": "https://research.fas.harvard.edu/pi-eligibility",
+      "note": "Institutional and funder eligibility rules."
+    },
+    {
+      "id": "tenure",
+      "title": "AAUP / Tenure",
+      "url": "https://www.aaup.org/tenure",
+      "note": "US tenure, stability and academic freedom."
+    },
+    {
+      "id": "review",
+      "title": "AAUP / Evaluations and Reviews",
+      "url": "https://www.aaup.org/evaluations-and-reviews",
+      "note": "Review processes and appointment outcomes."
+    },
+    {
+      "id": "ranks",
+      "title": "SUSTech / Faculty Directory",
+      "url": "https://sustech.edu.cn/zh/colleges/",
+      "note": "Faculty rank and tenure status as separate labels."
+    },
+    {
+      "id": "phd-name",
+      "title": "Penn / The Meaning of PhD",
+      "url": "https://globalyouth.wharton.upenn.edu/glossary/phd/",
+      "note": "The broad meaning of Philosophy in the degree name."
+    },
+    {
+      "id": "rap-sustech",
+      "title": "SUSTech / Research Assistant Professors",
+      "url": "https://phy.sustech.edu.cn/contact/recru/cid/278.html?lang=zh-cn",
+      "note": "RAP, research duties and research professorial titles."
+    },
+    {
+      "id": "ra-tasks",
+      "title": "UChicago / Research Assistants",
+      "url": "https://stonecenter.uchicago.edu/get-involved/work-with-us/",
+      "note": "Undergraduate and graduate research assistant work."
+    },
+    {
+      "id": "ra-sustech",
+      "title": "SUSTech / Research Assistant Recruitment",
+      "url": "https://bio.sustech.edu.cn/contact/recru/cid/39.html?lang=zh-cn&page=20",
+      "note": "Research assistant recruitment for degree holders."
+    },
+    {
+      "id": "ta-work",
+      "title": "UChicago / Teaching Assistants",
+      "url": "https://teaching.uchicago.edu/node/52",
+      "note": "Teaching support and course responsibilities."
+    },
+    {
+      "id": "china-teacher-titles",
+      "title": "China / Teacher Title Levels",
+      "url": "https://www.bjfsh.gov.cn/zsk/zcwd/202301/t20230118_40057150.shtml",
+      "note": "Assistant lecturer, lecturer, associate professor and professor."
+    },
+    {
+      "id": "china-research-titles",
+      "title": "China / Research Title Levels",
+      "url": "https://www.mohrss.gov.cn/zyjsrygls/ZYJSRYGLSzhengcewenjian/201905/t20190510_317508.html",
+      "note": "Research intern, assistant researcher, associate researcher and researcher."
+    },
+    {
+      "id": "faculty-titles",
+      "title": "Stanford / Faculty and Staff Titles",
+      "url": "https://facultyhandbook.stanford.edu/index/chapter-1-university",
+      "note": "Professorial ranks, research staff and appointment types."
+    },
+    {
+      "id": "chair-ustc",
+      "title": "USTC / Chair Professor Appointments",
+      "url": "https://hr.ustc.edu.cn/cn/personnel/uploadfile/P0327/638555962827765180.pdf",
+      "note": "A university chair-professor appointment scheme."
+    },
+    {
+      "id": "endowed-stanford",
+      "title": "Stanford / Endowed Chairs",
+      "url": "https://ed.stanford.edu/news/stanford-receives-two-new-endowed-chairs-education",
+      "note": "Named professorships supported by endowments."
+    },
+    {
+      "id": "distinguished-colorado",
+      "title": "Colorado / Distinguished Professorships",
+      "url": "https://www.cu.edu/sites/default/files/1017.pdf",
+      "note": "Recognition for outstanding academic contributions."
+    },
+    {
+      "id": "appointment-labels",
+      "title": "Washington / Faculty Appointments",
+      "url": "https://ap.washington.edu/ahr/policies/uw-faculty-policy-primer/",
+      "note": "Visiting, adjunct and teaching appointments."
+    },
+    {
+      "id": "emeritus-uw",
+      "title": "Washington / Emeritus Status",
+      "url": "https://ap.washington.edu/ahr/academic-titles-ranks/emeritus-retiree-appointments/",
+      "note": "Recognition conferred in connection with retirement."
+    },
+    {
+      "id": "lecturer-oxford",
+      "title": "Oxford / Academic Staff Titles",
+      "url": "https://www.ox.ac.uk/about/how-we-are-run/governance-finance/legislation/statutes",
+      "note": "An example of lecturer and associate-professor nomenclature."
+    },
+    {
+      "id": "honorary-ucl",
+      "title": "UCL / Honorary Appointments",
+      "url": "https://www.ucl.ac.uk/human-resources/employees/working-ucl/honorary-staff-appointments-procedure",
+      "note": "Honorary titles and academic collaboration."
+    },
+    {
+      "id": "independent-pi-moe",
+      "title": "China MOE / Independent PIs",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/moe_2082/zl_2020n/2020_zl66/202012/t20201218_506355.html",
+      "note": "Autonomy in research, teams, funding and student training."
+    },
+    {
+      "id": "independent-pi-sustech",
+      "title": "SUSTech / An Independent PI",
+      "url": "https://eicn.sustech.edu.cn/faculty/detail/id/80.html?lang=zh-cn",
+      "note": "An assistant professor identified as an independent PI."
+    }
+  ]
+}

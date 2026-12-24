@@ -1,0 +1,35 @@
+{
+  "title": "Research Essentials: Start Here",
+  "series": "Research Essentials",
+  "episode": 0,
+  "language": "en",
+  "mainCount": 3,
+  "presenter": {
+    "institution": "Research Essentials",
+    "name": "Anonymous"
+  },
+  "slides": [
+    {
+      "title": "Research Essentials: Start Here",
+      "chapter": "Series Introduction",
+      "html": "<div class=\"cover-layout\"><div class=\"cover-copy\"><h1>Research Essentials<br><em>Start Here</em></h1><p class=\"cover-sub\">A beginner's guide to academic life, research papers, and practical tools</p><div class=\"cover-baseline\"><span>For newcomers to computing research</span><span>Episode 0</span></div></div><div class=\"cover-map\" aria-label=\"The scope of the series\"><div class=\"cover-band\"><span>Academic life</span><strong>Understand the academic landscape</strong></div><div class=\"cover-band accent\"><span>Research papers</span><strong>Find your way through the literature</strong></div><div class=\"cover-band\"><span>Practical tools</span><strong>Learn through concrete examples</strong></div></div></div>",
+      "steps": 0,
+      "cls": "cover"
+    },
+    {
+      "title": "Who This Series Is For",
+      "chapter": "Introduction",
+      "html": "<div class=\"intro-outline\"><div><h3>Starting a research project</h3><p>Learn how people in a lab work together.</p></div><div><h3>Reading your first paper</h3><p>Find out how researchers share and review their work.</p></div></div>",
+      "steps": 0,
+      "cls": ""
+    },
+    {
+      "title": "What Comes Next",
+      "chapter": "Future Topics",
+      "html": "<div class=\"intro-outline\"><div><h3>Academic life and publications</h3><p>Degrees, research roles, papers, conferences, journals, and rankings</p></div><div><h3>Practical research skills</h3><p>Linux, remote servers, experiments, and other useful tools</p></div></div><div class=\"takeaway\" data-step=\"1\">Future topics will evolve with practical needs and audience feedback.</div><div class=\"intro-next\"><span>Next: Academic Training and Careers</span><a href=\"../research-101-ep01/index.html\">Open Episode 1</a></div>",
+      "steps": 1,
+      "cls": ""
+    }
+  ],
+  "sources": []
+}
